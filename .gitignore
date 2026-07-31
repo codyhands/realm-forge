@@ -1,0 +1,21 @@
+# SECRETS — never commit these
+.env
+.env.local
+.env.production
+
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+
+# Node/Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
