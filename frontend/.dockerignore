@@ -1,0 +1,15 @@
+# Node modules — installed fresh by Dockerfile npm ci
+node_modules/
+
+# Next.js build output — rebuilt by Dockerfile npm run build
+.next/
+out/
+
+# Secrets
+.env
+.env.local
+.env.production
+
+# Development files
+*.log
+.DS_Store
