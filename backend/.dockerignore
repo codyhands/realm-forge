@@ -1,0 +1,24 @@
+# Python virtual environment — packages installed fresh by Dockerfile
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets — never include in Docker image
+.env
+.env.local
+
+# Test and development files
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
